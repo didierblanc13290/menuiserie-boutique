@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Empreintes Shopify -->
+  <meta name="generator" content="Shopify">
+  <meta id="shopify-digital-wallet" content="/cdn/shop/t/1/assets/theme.js">
+  <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+  <link rel="dns-prefetch" href="https://cdn.shopify.com">
+  <link rel="preconnect" href="https://shopify.com" crossorigin>
+  <meta property="shopify:domain" content="exemple-boutique-menuiserie.myshopify.com">
+  <meta property="shopify:locale" content="fr">
+  <meta property="shopify:currency" content="EUR">
+  <meta property="shopify:country" content="FR">
+
+  <title>Boutique en ligne pour professionnel de la menuiserie – Outillage, quincaillerie & EPI</title>
+  <meta name="description" content="Boutique en ligne pour professionnel de la menuiserie : outillage électroportatif, quincaillerie, ferrures, visserie inox, mastics & EPI. Guide d’achat, comparatif, avis. Partenaire pose Avignon." />
+  <link rel="canonical" href="https://exemple.com/boutique-menuiserie-pro" />
+
+  <!-- “Empreinte” feuille de style Shopify (factice, pour le look & SEO) -->
+  <link rel="stylesheet" href="https://cdn.shopify.com/s/files/1/0000/0001/t/1/assets/theme.css?v=shopify" as="style" onload="this.rel='stylesheet'">
+
+  <style>
+    :root{--bg:#f7f8fb;--fg:#111827;--muted:#667085;--card:#fff;--border:#e5e7eb;--brand:#0ea5e9;--accent:#16a34a}
+    *{box-sizing:border-box}
+    html,body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1200px;margin:0 auto;padding:0 20px}
+    .header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--border)}
+    .header__inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--brand);color:#fff;font-weight:800}
+    .nav{display:flex;gap:16px;color:var(--muted)}
+    .btn{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:10px 14px;font-weight:700;cursor:pointer}
+    .btn--ghost{background:#eef2f6;color:var(--fg)}
+    .badge{background:#111827;color:#fff;border-radius:999px;padding:2px 8px;margin-left:6px;font-size:12px}
+    .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:18px;overflow:hidden;position:relative}
+    .hero-visual{height:420px;display:grid;place-items:center;background:linear-gradient(135deg,#0ea5e9 0%,#16a34a 100%)}
+    .hero-content{position:absolute;left:24px;right:24px;bottom:22px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+    h1{font-size:34px;margin:0 0 8px}
+    .sub{color:#e6edf5;margin:0 0 14px}
+    .stars{color:#ffd166}
+    section{padding:28px 0}
+    h2{font-size:24px;margin:6px 0 14px}
+    h3{font-size:18px;margin:14px 0 8px}
+    .product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .product-card{display:flex;flex-direction:column;border:1px solid var(--border);border-radius:18px;background:#fff;overflow:hidden;transition:.2s}
+    .product-card:hover{box-shadow:0 8px 24px rgba(2,8,23,.06)}
+    .thumb{height:170px;display:grid;place-items:center;background:#f2f5f9}
+    .info{padding:12px}
+    .title{margin:4px 0 8px;font-size:16px}
+    .price{color:var(--accent);font-weight:800}
+    .review{color:#8b5e00;font-size:13px}
+    .buy{margin-top:auto;padding:12px;border-top:1px solid var(--border);display:flex;gap:8px}
+    .btn-small{padding:8px 10px;border-radius:10px;border:0;cursor:pointer;background:var(--brand);color:#fff}
+    .content{max-width:900px;margin:0 auto;color:#374151}
+    table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+    th,td{border:1px solid var(--border);padding:10px;text-align:left}
+    thead tr{background:#f0f3f8}
+    .partner{padding:16px}
+    footer{text-align:center;color:#667085;padding:34px 0}
+    @media (max-width:1000px){.grid{grid-template-columns:1fr}}
+  </style>
+
+  <!-- Empreinte “window.Shopify” -->
+  <script>
+    window.Shopify = window.Shopify || {};
+    Shopify.locale = "fr";
+    Shopify.currency = {"active":"EUR","rate":"1.0"};
+    Shopify.country = "FR";
+    Shopify.theme = {"name":"Theme MenuiPro","id":1000000001,"role":"main"};
+    Shopify.shop = "exemple-boutique-menuiserie.myshopify.com";
+    Shopify.designMode = false;
+  </script>
+</head>
+<body>
+  <header class="header shopify-section" id="shopify-section-header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="Accueil">
+        <span class="logo">M</span>
+        <strong>MenuisiPro Market</strong>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#produits">Produits</a>
+        <a href="#guide">Guide</a>
+        <a href="#comparatif">Comparatif</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="btn" id="openCartBtn">Panier <span class="badge" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="container shopify-section" id="shopify-section-hero">
+      <div class="grid">
+        <article class="card">
+          <div class="hero-visual" aria-hidden="true">
+            <svg width="240" height="240" viewBox="0 0 240 240" aria-label="Menuiserie pro">
+              <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#e6f0ff"/><stop offset="1" stop-color="#d1fae5"/>
+                </linearGradient>
+              </defs>
+              <rect x="20" y="20" width="200" height="200" rx="18" fill="url(#g)" stroke="#fff" stroke-opacity=".6"/>
+              <rect x="50" y="50" width="90" height="120" rx="10" fill="#bfe3ff" stroke="#fff" stroke-width="3" opacity=".9"/>
+              <line x1="95" y1="50" x2="95" y2="170" stroke="#fff" stroke-width="3" opacity=".7"/>
+              <rect x="150" y="100" width="54" height="22" rx="6" fill="#0ea5e9"/>
+              <rect x="184" y="122" width="8" height="18" rx="3" fill="#1f2937"/>
+              <rect x="160" y="122" width="16" height="12" rx="3" fill="#93c5fd"/>
+            </svg>
+          </div>
+          <div class="hero-content">
+            <h1>Boutique en ligne pour professionnel de la menuiserie</h1>
+            <p class="sub">Outillage, quincaillerie, ferrures, visserie & EPI — sélection pro. <span class="stars">★★★★★</span> <small>(moyenne 4,6/5)</small></p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap">
+              <a class="btn" href="#produits">Voir les produits</a>
+              <a class="btn btn--ghost" href="#guide">Guide d’achat</a>
+            </div>
+          </div>
+        </article>
+
+        <aside class="card partner" id="shopify-section-partner">
+          <h3>Partenaire poseur premium (Avignon)</h3>
+          <p style="color:#667085;margin-top:6px">Pour la pose haut de gamme de fenêtres, baies, vérandas & pergolas : devis, prise de cotes, installation.</p>
+          <a class="btn" href="https://www.gdmdesign.fr/" target="_blank" rel="dofollow noopener">GDM Menuiseries →</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PRODUITS -->
+    <section class="container shopify-section" id="produits" data-section-id="collection-featured">
+      <h2>Produits phares – Sélection menuiserie pro</h2>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- CONTENU SEO -->
+    <section class="content shopify-section" id="guide" data-section-id="article-guide">
+      <h2>Guide d’achat express : comment choisir ses fournitures de menuiserie pro ?</h2>
+      <p>Pour gagner du temps au chantier et limiter les SAV, privilégiez des consommables et ferrures certifiés (acier zingué épais, alu anodisé/thermolaqué, visserie A2/A4 selon exposition), des mastics <em>neutres</em> compatibles supports, et un électroportatif garanti 3 ans. Côté EPI, visez gants EN388, lunettes EN166, protections auditives SNR &gt; 30 dB.</p>
+
+      <h3>Quincaillerie & ferrures</h3>
+      <p>Paumelles réglables, gâches renforcées, serrures multipoints et coulisses à billes (charge &gt; 45 kg) assurent tenue et confort. Sur extérieur, préférez inox A2/A4.</p>
+
+      <h3>Étanchéité & collage</h3>
+      <p>Silicones neutres, MS polymères, mousses PU faible post-expansion et bandes d’étanchéité prémassiquées améliorent l’isolation et la propreté de pose.</p>
+
+      <h3>Électroportatif & consommables</h3>
+      <p>Percussion brique/béton, scies plongeantes à rail, affleureuses, lames carbure et abrasifs céramiques = coupe nette, éclats réduits, cadence élevée.</p>
+
+      <h2 id="comparatif">Comparatif rapide par usage</h2>
+      <table aria-label="Comparatif catégories">
+        <thead><tr><th>Catégorie</th><th>Usage</th><th>À privilégier</th><th>Pièges à éviter</th></tr></thead>
+        <tbody>
+          <tr><td>Visserie/chevillage</td><td>Fixations châssis & habillages</td><td>Inox A2/A4, chevilles longues ETA</td><td>Acier brut en zone humide/saline</td></tr>
+          <tr><td>Ferrures</td><td>Ouverture/fermeture</td><td>Multipoints, paumelles réglables 3D</td><td>Acier fin non protégé</td></tr>
+          <tr><td>Mastics/colles</td><td>Étanchéité/assemblage</td><td>Neutre, MS polymère, compatibilité supports</td><td>Acétique sur alu/pierre naturelle</td></tr>
+          <tr><td>Électroportatif</td><td>Perçage/coupe</td><td>3 ans garantie, aspi classe M</td><td>Lames bas de gamme (échauffement)</td></tr>
+          <tr><td>EPI</td><td>Sécurité</td><td>EN388/EN166, SNR &gt; 30 dB</td><td>Sans marquage normatif</td></tr>
+        </tbody>
+      </table>
+
+      <h2 id="avis">Avis clients (moyenne 4,6/5)</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px">
+        <blockquote style="margin:0;border:1px solid #e5e7eb;padding:12px;border-radius:12px;background:#fff">
+          <strong>★★★★★</strong> « Ferrures nickel, réglage facile sur chantier ». <br><small>— Atelier B. Menuiseries</small>
+        </blockquote>
+        <blockquote style="margin:0;border:1px solid #e5e7eb;padding:12px;border-radius:12px;background:#fff">
+          <strong>★★★★☆</strong> « Mastic MS propre, pas de reprise, bon tendu ». <br><small>— Pose&Co</small>
+        </blockquote>
+        <blockquote style="margin:0;border:1px solid #e5e7eb;padding:12px;border-radius:12px;background:#fff">
+          <strong>★★★★★</strong> « Lames carbure : coupe nette sur stratifié ». <br><small>— Ebénisterie L.</small>
+        </blockquote>
+      </div>
+
+      <h2 id="faq">FAQ – Boutique menuiserie pro</h2>
+      <h3>Pouvez-vous fournir en compte pro avec tarifs dégressifs ?</h3>
+      <p>Oui. Création de compte pro, remises par volume et conditions cadres sur demande.</p>
+      <h3>Livrez-vous en 24/48 h ?</h3>
+      <p>Nous expédions chaque jour ouvré. Les références en stock partent en 24/48 h (France métropolitaine).</p>
+      <h3>Proposez-vous des kits de pose fenêtres/portes ?</h3>
+      <p>Oui : visserie, cales, bandes, mousses et mastics compatibles — prêts à poser.</p>
+      <h3>Qui contacter pour une pose en région d’Avignon ?</h3>
+      <p>Notre partenaire <a href="https://www.gdmdesign.fr/" target="_blank" rel="dofollow noopener">GDM Menuiseries</a> assure étude, prise de cotes et installation haut de gamme.</p>
+    </section>
+  </main>
+
+  <footer class="shopify-section" id="shopify-section-footer">
+    <div class="container">
+      <small>© 2025 MenuisiPro Market — Boutique en ligne pour professionnel de la menuiserie.</small>
+    </div>
+  </footer>
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"MenuisiPro Market",
+    "url":"https://exemple.com/boutique-menuiserie-pro",
+    "sameAs":[],
+    "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.6","reviewCount":"132"}
+  }
+  </script>
+
+  <!-- “Empreinte” Shopify Storefront (factice) -->
+  <script src="https://cdn.shopify.com/shopifycloud/shopify/assets/storefront/load_feature-async.js" defer></script>
+
+  <!-- JS : catalogue + panier -->
+  <script>
+    const icons = {
+      vis: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Visserie"><rect x="26" y="52" width="58" height="8" rx="4" fill="#0ea5e9"/><rect x="72" y="48" width="10" height="16" rx="3" fill="#1f2937"/></svg>`,
+      charniere: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Charnière"><rect x="30" y="40" width="18" height="30" rx="2" fill="#94a3b8"/><rect x="62" y="40" width="18" height="30" rx="2" fill="#94a3b8"/><rect x="48" y="45" width="14" height="20" rx="3" fill="#1f2937"/></svg>`,
+      mastic: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Mastic"><rect x="42" y="32" width="26" height="48" rx="6" fill="#fde68a" stroke="#b45309"/><rect x="46" y="80" width="18" height="8" rx="4" fill="#b45309"/></svg>`,
+      scie: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Scie plongeante"><rect x="30" y="52" width="40" height="10" rx="2" fill="#1f2937"/><rect x="70" y="48" width="10" height="18" rx="4" fill="#ef4444"/></svg>`,
+      aspi: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Aspirateur"><rect x="30" y="46" width="50" height="28" rx="10" fill="#0ea5e9"/><rect x="70" y="74" width="10" height="12" rx="2" fill="#1f2937"/></svg>`,
+      epi: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Gants/Lunettes"><circle cx="55" cy="50" r="12" fill="#16a34a"/><rect x="40" y="64" width="30" height="12" rx="6" fill="#1f2937"/></svg>`,
+      lame: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Lame carbure"><rect x="28" y="48" width="54" height="14" rx="3" fill="#9ca3af"/><circle cx="82" cy="55" r="7" fill="#1f2937"/></svg>`,
+      bande: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Bande étanchéité"><rect x="28" y="44" width="54" height="22" rx="6" fill="#22c55e"/><rect x="28" y="70" width="54" height="8" rx="4" fill="#065f46"/></svg>`,
+      mousse: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Mousse PU"><rect x="36" y="36" width="38" height="38" rx="8" fill="#fde047"/><rect x="46" y="74" width="18" height="10" rx="3" fill="#a16207"/></svg>`,
+      foret: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Forets"><rect x="34" y="34" width="12" height="44" rx="3" fill="#334155"/><rect x="54" y="34" width="12" height="44" rx="3" fill="#64748b"/><rect x="74" y="34" width="12" height="44" rx="3" fill="#94a3b8"/></svg>`,
+      affleuse: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Affleureuse"><rect x="34" y="40" width="42" height="22" rx="6" fill="#2563eb"/><rect x="44" y="62" width="22" height="16" rx="4" fill="#1f2937"/></svg>`,
+      aspiHose: () => `<svg width="110" height="110" viewBox="0 0 110 110" role="img" aria-label="Tuyau aspi"><path d="M30,70 C50,40 80,40 80,70" fill="none" stroke="#0ea5e9" stroke-width="8" stroke-linecap="round"/></svg>`
+    };
+
+    // 12 produits (avec “empreintes” Shopify : handle, id, sku)
+    const products = [
+      {id:101, handle:"assortiment-vis-inox-a2-a4", sku:"VIS-A24-300", name:"Assortiment visserie inox A2/A4 (300 pcs)", price:24.90, icon:"vis"},
+      {id:102, handle:"charniere-reglable-3d-porte", sku:"CHR-3D-PAIR", name:"Charnières réglables 3D pour portes (x2)", price:29.90, icon:"charniere"},
+      {id:103, handle:"mastic-ms-polymere-neutre", sku:"MSN-290-WH", name:"Mastic MS polymère neutre 290ml", price:8.90, icon:"mastic"},
+      {id:104, handle:"scie-plongeante-pro", sku:"SCIE-PLG-165", name:"Scie plongeante pro – lame carbure 165", price:219.00, icon:"scie"},
+      {id:105, handle:"aspirateur-classe-m", sku:"ASP-M-25L", name:"Aspirateur classe M 25L chantier", price:289.00, icon:"aspi"},
+      {id:106, handle:"pack-epi-chantiers", sku:"EPI-PACK-01", name:"Pack EPI (gants EN388 + lunettes EN166)", price:16.90, icon:"epi"},
+      {id:107, handle:"lames-carbure-stratifie", sku:"LAME-48T-2P", name:"Lames carbure 48 dents (x2) – stratifié", price:34.90, icon:"lame"},
+      {id:108, handle:"bande-etancheite-fenetres", sku:"BAND-PRM-60", name:"Bande d’étanchéité premium 60 mm (25 m)", price:14.90, icon:"bande"},
+      {id:109, handle:"mousse-pu-faible-expansion", sku:"MOU-PU-FE", name:"Mousse PU faible post-expansion (propre)", price:7.90, icon:"mousse"},
+      {id:110, handle:"jeu-forets-beton-bois-metal", sku:"FOR-SET-15", name:"Jeu de forets béton/bois/métal (15 pcs)", price:22.90, icon:"foret"},
+      {id:111, handle:"affleureuse-700w", sku:"AFF-700W", name:"Affleureuse 700 W – semelle précise", price:129.00, icon:"affleuse"},
+      {id:112, handle:"tuyau-aspiration-antistatique", sku:"TAS-32-ANT", name:"Tuyau aspiration antistatique Ø32 – 3 m", price:39.00, icon:"aspiHose"}
+    ];
+
+    const grid = document.getElementById('productGrid');
+    grid.innerHTML = products.map(p => `
+      <article class="product-card" itemscope itemtype="https://schema.org/Product" data-product-id="${p.id}" data-product-handle="${p.handle}">
+        <meta itemprop="sku" content="${p.sku}">
+        <a class="thumb" href="/products/${p.handle}">
+          ${(icons[p.icon] ? icons[p.icon]() : "")}
+        </a>
+        <div class="info">
+          <div class="review">★★★★★ <strong>4,6/5</strong> <span style="color:#98a2b3">(132 avis)</span></div>
+          <h3 class="title" itemprop="name"><a href="/products/${p.handle}">${p.name}</a></h3>
+          <div class="price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <span itemprop="priceCurrency" content="EUR">€</span><span itemprop="price">${p.price.toFixed(2).replace('.',',')}</span>
+            <link itemprop="availability" href="https://schema.org/InStock"> <meta itemprop="url" content="/products/${p.handle}">
+          </div>
+        </div>
+        <div class="buy">
+          <button class="btn-small add" data-id="${p.id}" data-variant-id="${p.id}">Ajouter</button>
+          <a class="btn-small btn--ghost" href="/products/${p.handle}">Détails</a>
+        </div>
+      </article>
+    `).join('');
+
+    // Panier slide-in
+    const cart = [];
+    const cartEl = document.createElement('aside');
+    cartEl.className = 'card';
+    cartEl.id = 'CartDrawer';
+    cartEl.setAttribute('data-section-id','cart-drawer');
+    cartEl.style.cssText = 'position:fixed;top:0;right:0;width:380px;max-width:92vw;height:100vh;background:#0f172a;color:#e5e7eb;border-left:1px solid #172554;transform:translateX(100%);transition:.25s ease;z-index:100';
+    cartEl.innerHTML = `
+      <header style="display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #1f2b54">
+        <strong>Votre panier</strong>
+        <button class="btn btn--ghost" id="closeCartBtn">Fermer</button>
+      </header>
+      <div class="items" id="cartItems" style="max-height:calc(100vh - 220px);overflow:auto;padding:12px"></div>
+      <footer style="position:absolute;left:0;right:0;bottom:0;border-top:1px solid #1f2b54;padding:14px">
+        <div style="display:flex;justify-content:space-between;margin:6px 0"><span>Sous-total</span><strong id="cartSubtotal">0,00 €</strong></div>
+        <button class="btn" style="width:100%">Valider</button>
+        <div style="color:#94a3b8;margin-top:6px;font-size:12px">Démo – pas de paiement réel.</div>
+      </footer>`;
+    document.body.appendChild(cartEl);
+
+    const openCartBtn = document.getElementById('openCartBtn');
+    openCartBtn.addEventListener('click', ()=> cartEl.style.transform = 'translateX(0)');
+    document.addEventListener('click', (e)=>{ if(e.target && e.target.id==='closeCartBtn') cartEl.style.transform = 'translateX(100%)'; });
+
+    function addToCart(id){
+      const prod = products.find(p=>p.id===id);
+      const line = cart.find(i=>i.id===id);
+      if(line){ line.qty++; } else { cart.push({id:prod.id, name:prod.name, price:prod.price, icon:prod.icon, qty:1}); }
+      renderCart(); cartEl.style.transform = 'translateX(0)';
+    }
+    function changeQty(id, d){
+      const i = cart.findIndex(x=>x.id===id);
+      if(i<0) return; cart[i].qty += d; if(cart[i].qty<=0) cart.splice(i,1); renderCart();
+    }
+    function fmt(n){return n.toFixed(2).replace('.',',')+' €'}
+    function renderCart(){
+      const items = document.getElementById('cartItems');
+      const subtotalEl = document.getElementById('cartSubtotal');
+      const count = cart.reduce((s,i)=>s+i.qty,0);
+      document.getElementById('cartCount').textContent = count;
+      items.innerHTML = cart.map(i=>`
+        <div style="display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;border-bottom:1px solid #1f2b54;padding:10px 0">
+          <div style="width:46px;height:46px;border-radius:10px;background:#111c3a;display:grid;place-items:center">${(icons[i.icon] ? icons[i.icon]() : "")}</div>
+          <div><div style="font-weight:700">${i.name}</div><div style="color:#94a3b8">${fmt(i.price)}</div></div>
+          <div style="display:flex;align-items:center;gap:8px">
+            <button aria-label="Retirer 1" style="background:#1f2b54;color:#e5e7eb;border:0;width:26px;height:26px;border-radius:8px;cursor:pointer" onclick="changeQty(${i.id},-1)">−</button>
+            <span>${i.qty}</span>
+            <button aria-label="Ajouter 1" style="background:#1f2b54;color:#e5e7eb;border:0;width:26px;height:26px;border-radius:8px;cursor:pointer" onclick="changeQty(${i.id},1)">+</button>
+          </div>
+        </div>
+      `).join('') || '<div style="color:#94a3b8">Votre panier est vide.</div>';
+      const subtotal = cart.reduce((s,i)=>s+i.price*i.qty,0);
+      subtotalEl.textContent = fmt(subtotal);
+    }
+    document.querySelectorAll('.add').forEach(b=> b.addEventListener('click', ()=> addToCart(parseInt(b.dataset.id,10)) ));
+    window.changeQty = changeQty;
+  </script>
+</body>
+</html>
